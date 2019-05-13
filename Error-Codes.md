@@ -7,7 +7,7 @@ Here is a list of sanctioned error codes in the project. Within the actual proje
   * the file contains bad line endings—i.e. `\n` terminators instead of `\r\n` (`InvalidLineEndings.ics`)
   * the file does not exist
   * the file lacks an ending `\r\n` (`INV_FILE-missingendCRLF.ics`)
-* `INV_CAL` is returned when the file can be opened, but the outermost [scope](https://github.com/jnguyen1098/iCalendarStresser/wiki/Glossary#calendar) (`Calendar`) is invalid. This can occur when
+* `INV_CAL` is returned when the file can be opened, but the outermost [scope](https://github.com/jnguyen1098/iCalendarStresser/wiki/Glossary#scope) (`Calendar`) is invalid. This can occur when
   * an attempt to enter a deeper scope (i.e. `Event`) is not made or is incorrectly formed (`BadLine.ics`, `MissingOpeningTag.ics`, `MissingOpeningTag2.ics`, `MissingOpeningTag3.ics`)
   * an attempt to enter a different scope is incorrectly [signaled](https://github.com/jnguyen1098/iCalendarStresser/wiki/Glossary#signal) (`INV_CAL-wrongendtag.ics`, `MissingEndCalendar.ics`)
   * there are 0 `Event`s in the `Calendar` (`MissingEvent.ics`, `MissingEvent2.ics`)
