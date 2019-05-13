@@ -30,7 +30,7 @@ char file[] = "TEST/ERROR_CODE/FileName.ics";
 Here we initialize
 * a `Calendar` to store the resultant parsed file in
 * an `ICalErrorCode` to store the resultant error code in
-* an `error` string to store the resultant [error string](https://github.com/jnguyen1098/iCalendarStresser/wiki/Glossary)
+* an `error` string to store the resultant [error string](https://github.com/jnguyen1098/iCalendarStresser/wiki/Glossary#error-string)
 * a `char` array to store the filename
 
 ***
@@ -47,7 +47,7 @@ Here we attempt to open and parse the iCalendar file and we store the error/resu
 if (code == INV_FILE) printf("GOOD: File %s successfully throws %s\n", file, error);
 else printf("BAD: File %s collides %s\n", file, error);
 ```
-Here is the actual validation part—if the `ICalErrorCode` returned by `createCalendar()` passes the assertion made previously, a message alerting of such is sent. If not, then we say that there is an [error collision](https://github.com/jnguyen1098/iCalendarStresser/wiki/Glossary) and we also send a message alerting of such.
+Here is the actual validation part—if the `ICalErrorCode` returned by `createCalendar()` passes the assertion made previously, a message alerting of such is sent. If not, then we say that there is an [error collision](https://github.com/jnguyen1098/iCalendarStresser/wiki/Glossary#error-collision) and we also send a message alerting of such.
 
 ***
 
