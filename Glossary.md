@@ -26,6 +26,10 @@ When two errors of differing scopes occur in the same `Calendar` file or object,
 
 The human readable representation of an `ICalErrorCode`, which `printError()` dynamically allocates and returns
 
+### Event
+
+`Calendar` component that contains information required for an event that has either happened or will happen.
+
 ### iCalendar
 
 Stands for the "Internet Calendaring and Scheduling Core Object Specification", which is a standardized MIME data type used to store and exchange calendaring and scheduling information such as events, to-dos, journal entries, and free/busy information.
