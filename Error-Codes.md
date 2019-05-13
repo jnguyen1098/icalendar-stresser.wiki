@@ -1,4 +1,4 @@
-Here are a list of sanctioned error codes in the project. Within the actual project code itself, it is referred to by the alias `ICalErrorCode`.
+Here is a list of sanctioned error codes in the project. Within the actual project code itself, it is referred to by the alias `ICalErrorCode`.
 
 * `OK` is returned when there is no problem in parsing the file. This code is mutually exclusive of all others.
 * `INV_FILE` is returned when opening the file fails. This can occur when
