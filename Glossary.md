@@ -127,4 +127,4 @@ to which I've taken on the term "signaling" to refer to these `BEGIN` and `END` 
 
 ### Version
 
-Refers to the version of the iCalendar standard being used. It is of great question why this is even present in the project, as version `2.0` corresponds to the [RFC 5545](https://tools.ietf.org/html/rfc5545) standard that we based this project on—any other values would make no sense as they would veer away from the specification built upon.
+`Calendar` `Property` that refers to the version of the iCalendar standard being used. It is of great question why this is even present in the project, as version `2.0` corresponds to the [RFC 5545](https://tools.ietf.org/html/rfc5545) standard that we based this project on—any other values would make no sense as they would veer away from the specification built upon.
