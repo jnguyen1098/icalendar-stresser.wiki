@@ -2,6 +2,14 @@
 
 `Property` of an `Alarm` that determines the trigger action. `AUDIO`, `DISPLAY`, `EMAIL` are possible actions. This project only really deals with audio alarms.
 
+### Alarm
+
+`Calendar` component that contains information about an alarm attached to an `Event`.
+
+### Calendar
+
+Either refers to an iCalendar file or an iCalendar data structure used within the [iCalendar Manager](https://github.com/jnguyen1098/iCalendarManager).
+
 ### Component
 
 Collections of properties that express a certain `Calendar` semantic.
